@@ -354,8 +354,11 @@ Record the result-set version in the store index's mapping `_meta`:
 
 ```json
 {
+  {
   "_meta": {
-    "store_version": "2026-11-30T20:00:00Z"
+      "target_version": "1.0.0",
+      "updated_at": "2026-11-30T20:00:00Z"
+    }
   }
 }
 ```
