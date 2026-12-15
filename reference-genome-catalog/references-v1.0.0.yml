@@ -217,6 +217,23 @@ unresolved_references:
       Compare affected BAM sequence dictionaries against the standard
       ROS reference and check for additional ERCC sequence names
       and lengths.
+  
+  - id: UBC_CanFam3.1
+    base_reference: CanFam3.1
+    status: verified
+    affected_studies:
+      - UBC01
+      - UBC02
+      - UBC03
+    verification:
+      base_reference: verified
+    reason: >
+      BAM header inspection did not resolve a catalog reference for these
+      studies. Use CanFam3.1 as a manual frontend fallback only when header
+      matching leaves the reference unresolved.
+    required_check: >
+      Compare the affected BAM sequence dictionaries against the standard
+      CanFam3.1 reference for matching contig names and lengths.
 
 # Confirmed reference distributions without verified, usable assets.
 unsupported_references: []
