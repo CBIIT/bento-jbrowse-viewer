@@ -24,6 +24,7 @@ references:
       - Cfam3
       - camFam3
       - canFam3_2pass
+      - canFam3.fa
 
     distribution:
       id: CanFam3.1_ucsc_canFam3
